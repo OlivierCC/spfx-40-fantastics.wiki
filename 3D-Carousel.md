@@ -8,7 +8,7 @@ This web part uses also the [Custom Fields library](https://github.com/OlivierCC
 Thanks to this WP, you can insert your text, change the radius, the direction, the size, the font, etc.
 Your title has now an awesome look.
 
-![3DCarousel](./assets/3dcarouseloverview.gif)
+![3DCarousel](../master/assets/3dcarouseloverview.gif)
 
 ### Features
 
