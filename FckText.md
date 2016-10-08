@@ -2,7 +2,6 @@
 
 The FckText Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version.
 This web part adds an WYSIWYG html editor based on the [FCKEDITOR plugin](http://ckeditor.com).
-This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
 
 Thanks to this WP, you can insert your text and modify the content with the FCK Editor, with a toolbar in different mode as full, standard or basic.
 
