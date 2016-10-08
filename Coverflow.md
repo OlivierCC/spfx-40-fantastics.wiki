@@ -8,13 +8,13 @@ The coverflow renders a dynamic coverflow carousel. This web part implements [jq
 ### Features
 
 You can configure the following Web Part settings:
-* **items**:
-* **duration**:
-* **easing**:
-* **density**:
-* **innerOffset**:
-* **innerScale**:
-* **shadow**:
+* **items**: Defines the list of carousel items with a Title (mandatory), Picture (mandatory), Link Url (optional), Linke Text (optional)
+* **duration**: The speed of animation. Use one of the standard constants "slow", "normal", "fast"
+* **easing**: Transition effect
+* **density**: items density
+* **innerOffset**: items offset
+* **innerScale**: items scale
+* **shadow**: Add a shadow 
 * **Text Panel Enable**: enable textpanel
 * **Text Panel Position**: inside_bottom, inside_top, inside_center, top, bottom the position of the textpanel
 * **Text Panel Font**: textpanel title font family. if null - take from css
