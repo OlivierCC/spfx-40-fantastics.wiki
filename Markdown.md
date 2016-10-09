@@ -1,6 +1,6 @@
 # Markdown Web Part
 
-The Markdown Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version. This web part adds a markdown (md) content render Web Part with a dedicated MD editor. This web part uses the [simplemde plugin](https://simplemde.com/) as Markdown editor and the [showdownjs plugin](https://github.com/showdownjs/showdown) to render the markdown as HTML.
+The Markdown Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version. This web part adds a markdown (md) content render with a dedicated MD editor in edit mode. This web part uses the [simplemde plugin](https://simplemde.com/) as Markdown editor and the [showdownjs plugin](https://github.com/showdownjs/showdown) to render the markdown as HTML.
 
 Thanks to this WP, you can insert text and edit it with Markdown syntax.
 
