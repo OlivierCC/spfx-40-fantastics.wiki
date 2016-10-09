@@ -1,4 +1,4 @@
-# AnimatedTextWeb Part
+# AnimatedText Web Part
 
 The AnimatedText Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version.
 
