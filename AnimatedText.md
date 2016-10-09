@@ -19,6 +19,7 @@ You can manage the following settings:
 * **duration**: duration in ms
 * **letterEnd**: defines the state of a letter at the end. Can be restore, stay, destroy or rewind
 * **elementEnd**:  defines the state of an element at the end. Can be restore, stay or destroy 
+* **align**: defines the text align, can be left, center or right
 * **font**: specifies the font family as Arial, Verdana, etc.
 * **size**: sets the font size
 * **color**: sets the font color
