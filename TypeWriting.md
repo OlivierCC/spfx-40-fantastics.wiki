@@ -1,11 +1,6 @@
-# ArcText Web Part
+# Type Writing Web Part
 
-The ArcText Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version.
-This web part adds a curved text effect to your titles.
-This project uses the JQuery plugin [jquery.arctext.js](https://github.com/codrops/Arctext) created by Pedro Botelho.
-This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
-
-Thanks to this WP, you can insert your text and configure an automatic type writing effect on your text. Very usefull to deliver important messages or just give a clean style to your text. This web part used the [typewriting.js](https://github.com/EddieWen-Taiwan/TypeWriting.js/) plugin.
+Thanks to this WP, you can insert your text and configure an automatic type writing effect on your text. Very usefull to deliver important messages or just give a clean style to your text. This web part used the [typewriting.js](https://github.com/EddieWen-Taiwan/TypeWriting.js/) plugin. This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
 
 ![TypeWriting](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/typewritingoverview.gif)
 
