@@ -2,8 +2,8 @@
 
 The grid gallery Web Part renders a pictures slideshow with grid of thumbnails.
 This web part implements [unitegallery.js](https://github.com/vvvmax/unitegallery/)
-(a popular jquery script) as a client side web part for SharePoint.
-This web part is able to query a SharePoint Picture Library to find the images and render it as a carousel.
+(a popular jquery script) as a client side web part for SharePoint. This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
+This web part is able to query a SharePoint Picture Library to find the images and render it as a carousel. 
 
 ![Grid Gallery](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/gridgalleryoverview.gif)
 
