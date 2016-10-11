@@ -1,6 +1,6 @@
 # Social Share Web Part
 
-The Social Share Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version. This web part generates a social buttons toolbar in your page to recommand the currrent page to other users. You can choose between two kinds of toolbar: horizontal and vertical, and you can also choose the icons size (16 or 32). You can add buttons from 100+ social providers, as of course Yammer, Linkedin, Twitter, Facebook, etc.
+The Social Share Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version. This web part generates a social buttons toolbar in your page to recommand the currrent page to other users. You can choose between two kinds of toolbar: horizontal and vertical, and you can also choose the icons size (16x16 or 32x32). You can add buttons from 100+ social providers, as of course Yammer, Linkedin, Twitter, Facebook, etc.
 
 This web part uses the services of [Addthis](http://www.addthis.com/), which is a provider of social toolbars. If you want to track your social shares, you can subscribe to Addthis services and set your pubid (ex: 'ra-12234982') in the web part properties.
 
