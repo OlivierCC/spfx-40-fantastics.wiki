@@ -1,7 +1,7 @@
 # Coverflow Web Part
 
-The coverflow renders a dynamic coverflow carousel. This web part implements [jquery.coverflow.js](https://vanderlee.github.io/coverflow/)
-(a popular jQuery script) as a client side web part for SharePoint. 
+The coverflow renders a dynamic coverflow carousel. This web part uses the [jquery.coverflow.js](https://vanderlee.github.io/coverflow/)
+(a popular jQuery script) as a client side web part for SharePoint.  This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
 
 ![tiles gallery](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/coverflowoverview.gif)
 
