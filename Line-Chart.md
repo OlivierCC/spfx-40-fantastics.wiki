@@ -7,7 +7,7 @@ The Line Chart Web Part is a SharePoint client side web part built with the Shar
 ### Features
 
 You can manage the following settings:
-* **items**: a collection of items with the following properties: Label, Value, Color, Hover Color
+* **items**: a collection of items with the following properties: Label, Value
 * **responsive**: indicates if the chart will automatically fit the parent zone size
 * **width**: if responsive is false, sets the chart width
 * **height**: if responsive is false, sets the chart height
