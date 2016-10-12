@@ -1,6 +1,6 @@
 # Polar Chart Web Part
 
-The Polar Chart Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version. This web part insert a Polar Chart in your pages, and you can manage the pie settings as items, color, title, legends, etc. This web part uses [chart.js lib](http://www.chartjs.org/).  This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
+The Polar Chart Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version. This web part insert a Polar Chart in your pages, and you can manage the polar settings as items, color, title, legends, etc. This web part uses [chart.js lib](http://www.chartjs.org/).  This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
 
 ![Polar Chart](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/polarchartoverview.gif)
 
