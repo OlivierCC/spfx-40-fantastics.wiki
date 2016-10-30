@@ -8,9 +8,7 @@ The news carousel web parts renders a dynamic news slider carousel in your page.
 ### Features
 
 You can configure the following Web Part settings:
-* **items**: you can manage a list of news items. A news item is composed with the following fields:
-1. Title
-2. Description
+* **items**: you can manage a list of news items. A news item is composed with the following fields: Title (mandatory), Description, Enable (mandatory), Link Url (mandatory), Picture (mandatory)
 * **Enable Arrows**: enable arrows onslider element
 * **Enable Bullets**: enable the bullets onslider element
 * **Enable Play Button**: true,false - enable play / pause button onslider element
