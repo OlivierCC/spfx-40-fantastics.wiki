@@ -1,1 +1,23 @@
-** doc in progress **
+# News Ticker Web Part
+
+The News Ticker Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version. With this Web Part, you can easily insert a simple news message vertical ticker, and change the ticker settings as layout, speed, etc.
+
+![News Ticker](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/newstickeroverview.gif)
+
+### Features
+
+You can manage the following settings:
+* **items**
+* **title: 
+* **width: 
+* **height: 
+* **speed: 
+* **borderRadius: 
+* **pausedMouseHover
+* **backgroundColor: 
+* **font: 
+* **fontSize: 
+* **fontColor:
+* **fontMssg: 
+* **fontSizeMssg: 
+* **fontColorMssg: 
