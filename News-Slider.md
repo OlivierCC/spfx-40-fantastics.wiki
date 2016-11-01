@@ -8,7 +8,7 @@ This web part uses [unitegallery.js](https://github.com/vvvmax/unitegallery/) an
 ### Features
 
 You can configure the following Web Part settings:
-* **Items**: 
+* **Items**: you can manage a list of news items. A news item is composed with the following fields: Title (mandatory), Description, Enable (mandatory), Link Url (mandatory), Picture (mandatory)
 * **Enable Arrows**: enable arrows onslider element
 * **Enable Icons**: enable icons in mouseover mode
 * **Enable Border**: enable border of the tile
