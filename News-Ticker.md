@@ -7,17 +7,17 @@ The News Ticker Web Part is a SharePoint client side web part built with the Sha
 ### Features
 
 You can manage the following settings:
-* **items**
-* **title: 
-* **width: 
-* **height: 
-* **speed: 
-* **borderRadius: 
-* **pausedMouseHover
-* **backgroundColor: 
-* **font: 
-* **fontSize: 
-* **fontColor:
-* **fontMssg: 
-* **fontSizeMssg: 
-* **fontColorMssg: 
+* **items**: list of news to display. A news is composed with a Title, Enable and Link Url
+* **title**: Title to display on top of the messages. By Default is 'Latest News'
+* **width**: Ticker width
+* **height**: Ticker height
+* **speed**: Speed in seconds (default is 10)
+* **borderRadius**: Radius of the borders
+* **pausedMouseHover**: Pause the scrolls of the mouse is hover a news
+* **backgroundColor**: Ticker bg color
+* **font**: title's font family
+* **fontSize**: title's font size
+* **fontColor**: title's font color
+* **fontMssg**: News message font family
+* **fontSizeMssg**: News message font size
+* **fontColorMssg**: News message font color
