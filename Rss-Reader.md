@@ -1,10 +1,12 @@
-# RSS Reader Web Part
+> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
 
-The RSS Reader Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version. This web part generates a list of RSS content from a specified Feed Url. You can control how many items to display, format the dates, the layout, etc. This web part uses [FeedEK.js lib](http://jquery-plugins.net/FeedEK/FeedEK.html#).
+# RSS Reader Web Part Overview
+
+The RSS Reader Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx). This web part generates a list of RSS content from a specified Feed Url. You can control how many items to display, format the dates, the layout, etc. This web part uses [FeedEK.js lib](http://jquery-plugins.net/FeedEK/FeedEK.html#).
 
 ![RSS Reader](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/rssreaderoverview.gif)
 
-### Features
+# Properties
 
 You can manage the following settings:
 * **feedUrl**: The Feed URL
