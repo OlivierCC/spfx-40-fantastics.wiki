@@ -36,7 +36,7 @@ item is enabled or disabled, a link url (optional) and a link text (optional).
 
 # Screenshots
 
-![3DCarousel](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/overview3dcarousel.png)
+![3DCarousel](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/overview3dcarousel_final.png)
 
 # Version history
 
