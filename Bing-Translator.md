@@ -1,6 +1,6 @@
 > Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
 
-# Bing Translator Web Part
+# Bing Translator Web Part Overview
 
 The Bing Translator Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx). This web part insert a Bing Translator widget in your pages. With this widget, the user can translate automatically all the content of the current page in a target language. 
 
