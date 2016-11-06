@@ -1,4 +1,4 @@
-# 3D Carousel Web Part
+# 3D Carousel Web Part Overview
 
 The 3D Carousel Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version.
 This web part adds a 3D carousel animation with picture, title and link.
@@ -10,7 +10,7 @@ Your title has now an awesome look.
 
 ![3DCarousel](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/3dcarouseloverview.gif)
 
-### Features
+# Properties
 
 You can configure the following Web Part settings:
 * **Manage items**: Collection of carousel items. An item is composed of a Title (mnandatory), a Picture Url (mandatory), a boolean to indicate if the
@@ -33,3 +33,12 @@ item is enabled or disabled, a link url (optional) and a link text (optional).
 * **Title Font**: specifies the Title font family as Arial, Verdana, etc.
 * **Title Size**: sets the Title font size
 * **Title Color**: sets the Title font color
+
+# Solution
+
+Solution|Author(s)
+--------|---------
+spfx-40-fantastics | Olivier Carpentier (@olivierc)
+
+#Screenshots
+
