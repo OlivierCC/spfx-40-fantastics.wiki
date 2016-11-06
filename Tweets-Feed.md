@@ -1,10 +1,12 @@
-# Tweets Feed Web Part
+> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
 
-The Tweets Feed Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version. This web part generates a Twitter Feed on the page, based on the specified account. This Web Part uses the [Twitter API](https://dev.twitter.com/web/embedded-timelines/parameters) to integrate the timeline. This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
+# Tweets Feed Web Part Overview
+
+The Tweets Feed Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx). This web part generates a Twitter Feed on the page, based on the specified account. This Web Part uses the [Twitter API](https://dev.twitter.com/web/embedded-timelines/parameters) to integrate the timeline. This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
 
 ![Tweets Feed](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/tweetsfeedoverview.gif)
 
-### Features
+# Properties
 
 You can manage the following settings:
 * **account**: your Twitter account. Basically you use with or without the '@'
