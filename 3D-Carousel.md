@@ -1,6 +1,8 @@
+> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
+
 # 3D Carousel Web Part Overview
 
-The 3D Carousel Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version.
+The 3D Carousel Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx).
 This web part adds a 3D carousel animation with picture, title and link.
 This project uses the JQuery plugin [jquery.cloud9carousel.js](http://specious.github.io/cloud9carousel/) created by R. Cecco.
 This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
