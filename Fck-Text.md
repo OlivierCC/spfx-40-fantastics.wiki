@@ -19,7 +19,7 @@ You can manage the following settings:
 
 # Screenshots
 
-![3DCarousel](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/overviewfckeditor.png)
+![3DCarousel](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/overviewfcktextsmall_final.png)
 
 # Source Code
 
