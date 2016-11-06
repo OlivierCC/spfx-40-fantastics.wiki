@@ -1,10 +1,12 @@
-# Tiles Menu Web Part
+> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
+
+# Tiles Menu Web Part Overview
 
 The tiles menu web part generates a dynamic clickable titles gallery in your web page. This web part uses [unitegallery.js](https://github.com/vvvmax/unitegallery/).
 
 ![tiles menu](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/tilesmenuoverview.gif)
 
-### Features
+# Properties
 
 You can configure the following Web Part settings:
 * **Items**: You can insert menu items. Each menu item can have the following properties: Title, Description, Enable, Link Url, Picture
