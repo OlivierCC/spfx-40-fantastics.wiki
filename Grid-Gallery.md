@@ -1,4 +1,6 @@
-# Grid Gallery Web Part
+> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
+
+# Grid Gallery Web Part Overview
 
 The grid gallery Web Part renders a pictures slideshow with grid of thumbnails.
 This web part implements [unitegallery.js](https://github.com/vvvmax/unitegallery/)
@@ -7,7 +9,7 @@ This web part is able to query a SharePoint Picture Library to find the images a
 
 ![Grid Gallery](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/gridgalleryoverview.gif)
 
-### Features
+# Properties
 
 You can configure the following Web Part settings:
 * **Query**: you must select a current web picture library and select order by conditions
