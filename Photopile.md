@@ -36,7 +36,7 @@ If you are a SharePoint web developer, you can be interested by the following co
 
 # Screenshots
 
-![3DCarousel](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/overviewphotopile.png)
+![3DCarousel](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/overviewsliderphotopile.png)
 
 # Source Code
 
