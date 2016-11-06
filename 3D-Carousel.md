@@ -34,11 +34,19 @@ item is enabled or disabled, a link url (optional) and a link text (optional).
 * **Title Size**: sets the Title font size
 * **Title Color**: sets the Title font color
 
+# Screenshots
+
+
+# Version history
+
+Version|Date|Comments
+-------|----|--------
+1.0|September 2016|Initial release
+
 # Solution
 
 Solution|Author(s)
 --------|---------
 spfx-40-fantastics | Olivier Carpentier (@olivierc)
 
-#Screenshots
 
