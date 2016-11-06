@@ -1,8 +1,8 @@
 > Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
 
-# AnimatedText Web Part Overview
+# Animated Text Web Part Overview
 
-The AnimatedText Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx).
+The Animated Text Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx).
 
 This web part adds a text with an animated effect. This project uses the JQuery plugin [letterfx.js](https://github.com/TuxSudo/letterfx)
 This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
