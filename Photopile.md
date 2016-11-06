@@ -1,7 +1,9 @@
-# Photopile Web Part
+> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
 
-The photopile-web-part project is a SharePoint web part built using the SharePoint Framework (SPFx) in the preview version.
-This project implements the great [Photopile.Js](https://github.com/bigbhowell/Photopile-JS) created by Brian W. Howell
+# Photopile Web Part Overview
+
+The photopile-web-part project is a SharePoint web part built using the SharePoint Framework (SPFx).
+This Web Part uses the great [Photopile.Js](https://github.com/bigbhowell/Photopile-JS) created by Brian W. Howell
 (a popular jquery script) as a client side web part for SharePoint.
 
 With this Web Part, you can display the photos contained in a SharePoint Pictures Library as a cool image gallery that
@@ -10,7 +12,7 @@ simulates a pile of photos scattered about on a surface. Thumbnail clicks remove
 
 ![Photpile Web Part displayed in SharePoint Workbench](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/photopileoverview.gif)
 
-### Features
+# Features
 
 This web part uses React, Office UI Fabric, JQuery, JQuery UI and Photopile.js. This web part is available in English (en-us)
 and French (fr-fr). You can use this web part with SharePoint Online (Office 365) or SharePoint Server 2016.
