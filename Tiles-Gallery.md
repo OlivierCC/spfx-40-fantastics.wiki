@@ -1,11 +1,13 @@
-# Tiles Images Gallery Web Part
+> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
 
-The tiles gallery renders a dynamic images gallery as titles. This web part implements [unitegallery.js](https://github.com/vvvmax/unitegallery/)
+# Tiles Images Gallery Web Part Overview
+
+The tiles gallery renders a dynamic images gallery as titles. This web part uses [unitegallery.js](https://github.com/vvvmax/unitegallery/)
 (a popular jquery script) as a client side web part for SharePoint. This web part is able to query a SharePoint Picture Library to find the images and render it as a tiles gallery.
 
 ![tiles gallery](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/tilesgalleryoverview.gif)
 
-### Features
+# Properties
 
 You can configure the following Web Part settings:
 * **Query**: you must select a current web picture library and select order by conditions
