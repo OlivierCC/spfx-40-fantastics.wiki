@@ -40,7 +40,7 @@ item is enabled or disabled, a link url (optional) and a link text (optional).
 
 # Source Code
 
-You can view the Web Part's source code at: https://github.com/OlivierCC/spfx-40-fantastics/tree/master/src/webparts/carousel3D
+https://github.com/OlivierCC/spfx-40-fantastics/tree/master/src/webparts/carousel3D
 
 # Version history
 
