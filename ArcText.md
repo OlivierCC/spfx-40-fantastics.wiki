@@ -1,6 +1,8 @@
-# ArcText Web Part
+> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
 
-The ArcText Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version.
+# ArcText Web Part Overview
+
+The ArcText Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx).
 This web part adds a curved text effect to your titles.
 This project uses the JQuery plugin [jquery.arctext.js](https://github.com/codrops/Arctext) created by Pedro Botelho.
 This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
@@ -10,7 +12,7 @@ Your title has now an awesome look.
 
 ![ArcText](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/arctextoverview.gif)
 
-### Features
+# Properties
 
 You can manage the following settings:
 * **Text**: sets your text
