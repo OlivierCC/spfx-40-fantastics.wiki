@@ -42,7 +42,7 @@ item is enabled or disabled, a link url (optional) and a link text (optional).
 
 https://github.com/OlivierCC/spfx-40-fantastics/tree/master/src/webparts/carousel3D
 
-## Minimal Path to Awesome
+# Minimal Path to Awesome
 
 - Clone this repository
 - in the command line run:
