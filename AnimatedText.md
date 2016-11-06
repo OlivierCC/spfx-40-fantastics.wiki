@@ -1,6 +1,8 @@
-# AnimatedText Web Part
+> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
 
-The AnimatedText Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version.
+# AnimatedText Web Part Overview
+
+The AnimatedText Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx).
 
 This web part adds a text with an animated effect. This project uses the JQuery plugin [letterfx.js](https://github.com/TuxSudo/letterfx)
 This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
@@ -9,7 +11,7 @@ Thanks to this WP, you can insert your text, choose an effect, change the timing
 
 ![AnimatedText](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/animatedtextoverview.gif)
 
-### Features
+# Properties
 
 You can manage the following settings:
 * **text**: sets your text
@@ -24,3 +26,40 @@ You can manage the following settings:
 * **size**: sets the font size
 * **color**: sets the font color
 * **backgroundColor**: sets the background color
+
+# Screenshots
+
+![3DCarousel](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/overviewanimatedtext.png)
+
+# Source Code
+
+https://github.com/OlivierCC/spfx-40-fantastics/tree/master/src/webparts/animatedText
+
+# Minimal Path to Awesome
+
+- Clone this repository
+- in the command line run:
+  - `npm install`
+  - `gulp serve`
+
+# Version history
+
+Version|Date|Comments
+-------|----|--------
+1.0|September 2016|Initial release
+
+# Solution
+
+Solution|Author(s)
+--------|---------
+spfx-40-fantastics | Olivier Carpentier (@olivierc)
+
+# The MIT License (MIT)
+
+Copyright (c) 2016 Olivier Carpentier
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
