@@ -28,7 +28,7 @@ You can manage the following settings:
 
 # Screenshots
 
-![3DCarousel](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/overviewsocialshare.png)
+![3DCarousel](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/overviewtsocialshare.png)
 
 # Source Code
 
