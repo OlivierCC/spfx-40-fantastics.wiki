@@ -1,10 +1,12 @@
-# Bar Chart Web Part
+> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
 
-The Bar Chart Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx) in the preview version. This web part insert a Bar Chart in your pages, and you can manage the bar chart settings as items, color, title, legends, etc. This web part uses [chart.js lib](http://www.chartjs.org/).  This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
+# Bar Chart Web Part Overview
+
+The Bar Chart Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx). This web part insert a Bar Chart in your pages, and you can manage the bar chart settings as items, color, title, legends, etc. This web part uses [chart.js lib](http://www.chartjs.org/).  This web part uses also the [Custom Fields library](https://github.com/OlivierCC/sp-client-custom-fields) to enhance the web part edition experience.
 
 ![Bar Chart](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/barchartoverview.gif)
 
-### Features
+# Properties
 
 You can manage the following settings:
 * **items**: a collection of items with the following properties: Label, Value, Color, Hover Color
