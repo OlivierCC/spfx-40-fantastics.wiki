@@ -38,6 +38,10 @@ item is enabled or disabled, a link url (optional) and a link text (optional).
 
 ![3DCarousel](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/overview3dcarousel_final.png)
 
+# Source Code
+
+You can view the Web Part's source code at: https://github.com/OlivierCC/spfx-40-fantastics/tree/master/src/webparts/carousel3D
+
 # Version history
 
 Version|Date|Comments
