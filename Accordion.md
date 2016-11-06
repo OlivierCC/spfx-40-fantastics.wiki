@@ -6,7 +6,7 @@ The Accordion Web Part is a SharePoint client side web part built with the Share
 
 ![Accordion](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/accordionoverview.gif)
 
-### Properties
+# Properties
 
 You can manage the following settings:
 * **tabs**: list of tabs. Each tab has 2 properties: Title and Content
