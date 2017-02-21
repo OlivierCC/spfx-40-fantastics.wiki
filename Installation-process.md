@@ -7,6 +7,7 @@
 To install these WebParts, you need:
 * An Office 365 Tenant, with the First Release mode activated. See the following page to learn [how to activate the first release mode](https://support.office.com/en-us/article/Set-up-the-Standard-or-First-Release-options-in-Office-365-3B3ADFA4-1777-4FF0-B606-FB8732101F47).
 * A SharePoint administrator account
+* Be sure that the following address are opened in your proxy: `spfx40fantastics.azureedge.net`, `cdn.ckeditor.com` 
 
 ## 1. Download the WebParts package
 
