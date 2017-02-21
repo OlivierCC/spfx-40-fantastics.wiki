@@ -43,3 +43,11 @@ As the SharePoint Framework is still in preview, you will see a warning message.
 Wait during the installation process (few minutes), and check that the App is correctly installed.
 
 ![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/06-install.png)
+
+Congrats, the SPFx 40 Fantastics are correctly installed, and you can now use it in your pages.
+
+
+## 4 How to use the WebParts in classical pages
+
+
+## 4 (BIS) How to use the WebParts in modern pages
