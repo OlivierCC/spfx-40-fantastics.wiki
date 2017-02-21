@@ -16,8 +16,11 @@ Download the SharePoint App (`sppkg` file) here and save it to your hard drive: 
 
 Go to the **SharePoint admin** page. Go to the **apps** section and click on the **Apps Catalog** (if the Apps Catalog do not exist, create it).
 
+![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/01-admin.png)
 
 In the Apps Catalog, go to the **Apps for SharePoint** section. Drag & Drop the downloaded `spfx-40-fantastics.sppkg` file in the Apps list. Wait during the deployment and verify that the package is correctly installed.
+
+![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/02-appscatalog.png)
 
 ## 3. Add the App in a SharePoint site
 
