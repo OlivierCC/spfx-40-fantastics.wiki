@@ -55,10 +55,16 @@ Go to an existing page, or create a new one. Edit the page, and click on **add W
 
 ![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/07-addwebpart.png)
 
-The WebParts are available in different groups, as "Maps, Charts" or "News Management", etc. Go to the group that you want, click on the WebPart that you want to use and click on OK button.
+The WebParts are available in different groups, as "Maps, Charts" or "News Management", etc. Go to the group that you want, click on the WebPart that you want to use and click on **OK** button.
 
 ![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/08-webparts.png)
 
+The WebPart is now insert in your page. To edit the properties, you can click on the top right menu, and click on the **Edit** button.
 
+![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/09-editwp.png) 
+
+In the old school WebPart properties pane, click on the **Configure** button.
+
+![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/10-editwp.png)
 
 ## 4 (BIS) How to use the WebParts in modern pages
