@@ -29,5 +29,7 @@ Go to the SharePoint site where you want to use the SPFx 40 Fantastics WebParts.
 
 ![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/03-addapp.png)
 
+Search the SPFx 40 fantastics, and click on the **SPFx 40 Fantastics** WebPart: 
 
+![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/04-selectapp.png)
 
