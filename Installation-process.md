@@ -25,5 +25,9 @@ In the Apps Catalog, go to the **Apps for SharePoint** section. Drag & Drop the 
 
 ## 3. Add the App in a SharePoint site
 
+Go to the SharePoint site where you want to use the SPFx 40 Fantastics WebParts. Go to the **Site Contents** page. Click on the **add an app** button.
+
+![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/03-addapp.png)
+
 
 
