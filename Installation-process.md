@@ -67,4 +67,9 @@ In the old school WebPart properties pane, click on the **Configure** button.
 
 ![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/10-editwp.png)
 
+The new WebPart properties pane is now available, and you can edit the properties:
+
+![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/11-properties.png)
+
+
 ## 4 (BIS) How to use the WebParts in modern pages
