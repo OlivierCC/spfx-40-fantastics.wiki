@@ -39,3 +39,7 @@ Search the SPFx 40 fantastics, and click on the **SPFx 40 Fantastics** WebPart:
 As the SharePoint Framework is still in preview, you will see a warning message. Click on the OK button to continue:
 
 ![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/05-preview.png)
+
+Wait during the installation process (few minutes), and check that the App is correctly installed.
+
+![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/06-install.png)
