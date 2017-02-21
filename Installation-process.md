@@ -24,7 +24,7 @@ In the Apps Catalog, go to the **Apps for SharePoint** section. Drag & Drop the 
 ![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/02-appscatalog.png)
 
 
-## 3. Add the App in a SharePoint site
+## 3. Add the App in a SharePoint site (classic or modern)
 
 Go to the SharePoint site where you want to use the SPFx 40 Fantastics WebParts. Go to the **Site Contents** page. Click on the **add an app** button.
 
@@ -73,3 +73,19 @@ The new WebPart properties pane is now available, and you can edit the propertie
 
 
 ## 4 (BIS) How to use the WebParts in modern pages
+
+The modern team sites and modern pages are very cool. You can use more easily the new client side web parts. To use the SPFx 40 Fantastics, use the following process.
+
+Create or go to a modern page. Edit the page. Identify the "+" button and click on it to discover the client side web parts.
+
+![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/12-modernaddwebpart.png)
+
+You can click on the top left button (with a pen icon) to edit the web part properties.
+
+![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/13-modernedit.png)
+
+The modern property pane appears and you can customize the web part. You do not need to save the properties, everything is automatically saved and you can preview in real time the modifications.
+
+![](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/assets/install/14-modernproperties.png)
+
+Have fun with the SPFx 40 Fantastics.
