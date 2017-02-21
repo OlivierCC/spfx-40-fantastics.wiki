@@ -1,6 +1,6 @@
 # Installing the SPFx 40 Fantastics WebParts
 
-> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments. You can install these WebParts in your SharePoint Online sites, but please remember that these WebParts can change and that you will need to uninstall. So my advice is: use it to test or play with these Web Parts, but not in a production project.
+> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments. You can install these WebParts in your SharePoint Online sites, but please remember that these WebParts can change and that you will need to uninstall. Our advice is: use it to test or play with these Web Parts, but not in a production project.
 
 ## Pre-requisites
 
@@ -8,5 +8,7 @@ To install these WebParts, you need:
 * An Office 365 Tenant, with the First Release mode activated. See the following page to learn [how to activate the first release mode](https://support.office.com/en-us/article/Set-up-the-Standard-or-First-Release-options-in-Office-365-3B3ADFA4-1777-4FF0-B606-FB8732101F47).
 * A SharePoint administrator account
 
+## 1. Download the WebParts package
 
+Download the SharePoint App (sppkg file) here and save it to your hard drive: [spfx-40-fantastics.sppkg](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/build/spfx-40-fantastics.sppkg)
 
