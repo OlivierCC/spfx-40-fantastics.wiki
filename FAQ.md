@@ -19,3 +19,12 @@ A: Not yet. The SharePoint Framework is currently in preview and is subject to c
 **Q: Can I use these web parts with SharePoint Server (and no SharePoint Online)?**
 
 A: No for the moment the SharePoint Framework is only available for SharePoint Online.
+
+**Q: Is that what these web parts will be available via the Office Store in the future?**
+
+A: Perhaps :-)
+
+**Q: Can I help develop these web parts?**
+
+A: Of course, any help is welcome. Simply develop your changes and submit them via Github.
+
