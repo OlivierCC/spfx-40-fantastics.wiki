@@ -15,6 +15,9 @@ You can manage the following settings:
 * **start**: defines the translation starting mode. Can be 'Manual' or 'Auto'
 * **language**: defines the source language. Leave empty to auto-detect language
 
+# Installing the web part
+
+[Click here to access to the Installation Process](https://github.com/OlivierCC/spfx-40-fantastics/wiki/Installation-process). You can install and test this web part without compiling the code by following this procedure.
 
 # Screenshots
 
