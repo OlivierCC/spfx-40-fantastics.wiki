@@ -44,7 +44,7 @@ If you are a SharePoint web developer, you can be interested by the following co
 
 # Source Code
 
-https://github.com/OlivierCC/spfx-40-fantastics/tree/master/src/webparts/photopileWebPart
+https://github.com/OlivierCC/spfx-40-fantastics/tree/master/src/webparts/photopile
 
 # Minimal Path to Awesome
 
