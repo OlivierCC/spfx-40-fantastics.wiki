@@ -23,6 +23,9 @@ You can manage the following settings:
 * **frequency**: frequency
 * **refreshTime**: refresh time in milliseconds
 
+# Installing the web part
+
+[Click here to access to the Installation Process](https://github.com/OlivierCC/spfx-40-fantastics/wiki/Installation-process). You can install and test this web part without compiling the code by following this procedure.
 
 # Screenshots
 
