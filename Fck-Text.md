@@ -13,13 +13,15 @@ Thanks to this WP, you can insert your text and modify the content with the FCK 
 
 You can manage the following settings:
 * **inline**: with this setting, you can choose if the toolbar appears over the text or in fixed position on top. Default is true.
-* **mode**: type of toolbar, can be 'standard', 'full' or 'basic'. Default is full.
-* **theme**: CKEEditor skin, can be 'moono' or 'kama'. Default is kama
 
 
 # Screenshots
 
 ![3DCarousel](https://github.com/OlivierCC/spfx-40-fantastics/blob/master/assets/overviewfcktextsmall_final.png)
+
+# Installing the web part
+
+[Click here to access to the Installation Process](https://github.com/OlivierCC/spfx-40-fantastics/wiki/Installation-process). You can install and test this web part without compiling the code by following this procedure.
 
 # Source Code
 
