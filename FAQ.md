@@ -30,4 +30,4 @@ A: Of course, any help is welcome. Simply develop your changes and submit them v
 
 **Q: Under what licensing model these web parts are distributed?**
 
-A: These web parts are distributed under the MIT Licence model. More information here: https://opensource.org/licenses/MIT
+A: These web parts are distributed under the MIT License model. More information here: https://opensource.org/licenses/MIT
