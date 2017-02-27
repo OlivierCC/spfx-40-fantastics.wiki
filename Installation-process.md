@@ -1,6 +1,6 @@
 # Installing the SPFx 40 Fantastics WebParts
 
-> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments. You can install these WebParts in your SharePoint Online sites, but please remember that these WebParts can change and that you will need to uninstall. Our advice is: use it to test or play with these Web Parts, but not in a production project.
+> Note: The SharePoint Framework is now in GA (v1.0.0.0)! This means that you can now deploy and use these web parts in production environments. Have fun!
 
 ## Pre-requisites
 
