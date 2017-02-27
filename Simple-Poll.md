@@ -1,5 +1,3 @@
-> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
-
 # Simple Poll Web Part Overview
 
 The Simple Poll Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx). This web part generates a simple poll (one question) based on a SharePoint survey list. This Web Part is perfect for simple surveys to insert on a homepage for example. Users can vote in 1 click and see the results in the form of a pie or bar chart.
