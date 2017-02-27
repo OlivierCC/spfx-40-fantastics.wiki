@@ -1,5 +1,3 @@
-> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
-
 # Audio Equalizer Web Part Overview
 
 The Audio Equalizer Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx). This web part generates an audio HTML5 player and will add an equalizer animation over the music. You can configure the audio file url, the equalizer colors, cols, etc. This web part uses [jquery Audio Equalizer lib](https://github.com/anawaz-cc/equalizer).
