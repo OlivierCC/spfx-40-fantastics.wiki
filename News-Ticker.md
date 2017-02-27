@@ -1,5 +1,3 @@
-> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
-
 # News Ticker Web Part Overview
 
 The News Ticker Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx). With this Web Part, you can easily insert a simple news message vertical ticker, and change the ticker settings as layout, speed, etc.
