@@ -1,5 +1,3 @@
-> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
-
 # News Carousel Web Part Overview
 
 The news carousel web parts renders a dynamic news slider carousel in your page. This web part implements [unitegallery.js](https://github.com/vvvmax/unitegallery/)
