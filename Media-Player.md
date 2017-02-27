@@ -1,5 +1,3 @@
-> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
-
 # Media Player Web Part Overview
 
 The Media Player Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx). With it, you can insert a video in your pages that is a HTML5 compatible video or audio files, a youtube video or a vimeo video. This web part uses [Plyr.js lib](https://plyr.io/).
