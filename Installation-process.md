@@ -11,7 +11,7 @@ To install these WebParts, you need:
 
 ## 1. Download the WebParts package
 
-Download the SharePoint App (`sppkg` file) here and save it to your hard drive: [spfx-40-fantastics.sppkg](https://github.com/OlivierCC/spfx-40-fantastics/raw/master/build/spfx-40-fantastics.sppkg)
+Download the SharePoint App (`sppkg` file) here and save it to your hard drive: [spfx-40-fantastics.sppkg](https://github.com/OlivierCC/spfx-40-fantastics/releases/download/1.0.0.0/spfx-40-fantastics.sppkg)
 
 ## 2. Deploy the App in the SharePoint Apps Catalog
 
