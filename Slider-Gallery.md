@@ -1,5 +1,3 @@
-> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
-
 # Slider Images Gallery Web Part Overview
 
 The slider gallery renders a dynamic slider on images. This web part uses[unitegallery.js](https://github.com/vvvmax/unitegallery/)
