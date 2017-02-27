@@ -14,7 +14,7 @@ A: No. You can just follow the setup described on this page: https://github.com/
 
 **Q: Can I use these web parts on a production site?**
 
-A: Not yet. The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments. You can install these WebParts in your SharePoint Online sites, but please remember that these WebParts can change and that you will need to uninstall. Our advice is: use it to test or play with these Web Parts, but not in a production project.
+A: Yes, since 02/26/2017, the SharePoint Framework is now in GA (General Availibility) and you can now use it in production.
 
 **Q: Can I use these web parts with SharePoint Server (and no SharePoint Online)?**
 
