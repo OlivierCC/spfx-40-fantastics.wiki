@@ -1,5 +1,3 @@
-> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
-
 # Social Share Web Part Overview
 
 The Social Share Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx). This web part generates a social buttons toolbar in your page to recommand the currrent page to other users. You can choose between two kinds of toolbar: horizontal and vertical, and you can also choose the icons size (16x16 or 32x32). You can add buttons from 100+ social providers, as of course Yammer, Linkedin, Twitter, Facebook, etc.
