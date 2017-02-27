@@ -1,5 +1,3 @@
-> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
-
 # Simple Carousel Web Part Overview
 
 The simple carousel Web Part renders a simple images pixs slideshow. This web part uses[unitegallery.js](https://github.com/vvvmax/unitegallery/)
