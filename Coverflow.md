@@ -1,5 +1,3 @@
-> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
-
 # Coverflow Web Part Overview
 
 The coverflow renders a dynamic coverflow carousel. This web part uses the [jquery.coverflow.js](https://vanderlee.github.io/coverflow/)
