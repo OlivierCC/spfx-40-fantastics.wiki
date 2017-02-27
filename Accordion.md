@@ -1,5 +1,3 @@
-> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
-
 # Accordion Web Part Overview
 
 The Accordion Web Part is a SharePoint client side web part built with the SharePoint Framework (SPFx). This web part helps to create an accordion control (you manage, add, delete, edit or move a tab dynamically) and the web part editor can easily modify the tabs content thanks a HTML editor (WYSIWYG). This web part uses the [jQueryUI](http://www.jqueryui.com) and [FCKEditor](http://www.ckeditor.com).
