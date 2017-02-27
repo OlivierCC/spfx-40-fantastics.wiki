@@ -1,5 +1,3 @@
-> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production environments.
-
 # Photopile Web Part Overview
 
 The photopile-web-part project is a SharePoint web part built using the SharePoint Framework (SPFx).
