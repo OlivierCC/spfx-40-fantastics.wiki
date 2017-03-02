@@ -1,4 +1,4 @@
-Welcome to the spfx-40-fantastics wiki!
+Welcome to the SPFx Fantastic 40 WebParts wiki!
 
 [Click here to go to project home page](https://github.com/OlivierCC/spfx-40-fantastics)
 
