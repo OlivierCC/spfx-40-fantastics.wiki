@@ -1,4 +1,4 @@
-# Installing the SPFx 40 Fantastics WebParts
+# Installing the SPFx Fantastic 40 WebParts
 
 > Note: The SharePoint Framework is now in GA (v1.0.0.0)! This means that you can now deploy and use these web parts in production environments. Have fun!
 
