@@ -24,7 +24,7 @@ A: No for the moment the SharePoint Framework is only available for SharePoint O
 
 A: Perhaps :-)
 
-**Q: I wish these web parts were available in new languages, is - it possible?
+**Q: I wish these web parts were available in new languages, is - it possible?**
 
 A: If you want to help us translate the web parts in other languages, yes it is possible. Send me a private message or use the Issues tab of this site.
 
